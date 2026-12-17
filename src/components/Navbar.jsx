@@ -24,7 +24,7 @@ function Navbar() {
          </div>
             </div>
             <div className="min-w-0">
-              <p className="text-base font-black uppercase tracking-wide text-slate-900 sm:text-lg">MajiTech plumbing Solution</p>
+              <p className="text-base font-black uppercase tracking-wide text-slate-900 sm:text-lg">Majitech Plumbing Solution</p>
               <p className="text-[9px] font-semibold uppercase tracking-[0.28em] text-slate-500 sm:text-[10px]">majitech.plumbing</p>
             </div>
           </Link>

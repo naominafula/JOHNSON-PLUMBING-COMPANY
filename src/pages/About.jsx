@@ -26,7 +26,7 @@ function About() {
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-sky-700">About Us</p>
           <h1 className="mt-3 text-4xl font-black text-slate-900 md:text-5xl">Delivering plumbing solutions with care and precision.</h1>
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            Majitech Company has been helping homeowners and businesses solve everyday plumbing challenges with dependable service and lasting solutions.
+            MajiTech Plumbing Solution has been helping homeowners and businesses solve everyday plumbing challenges with dependable service and lasting solutions.
           </p>
           <p className="mt-5 text-base leading-8 text-slate-600">
             From emergency repairs to custom installations, our team combines technical expertise with a strong commitment to customer care. We focus on quality, safety, and transparency in every project.

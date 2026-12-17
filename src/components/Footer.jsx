@@ -17,7 +17,7 @@ function Footer() {
           <div className="space-y-5">
             <div className="flex items-center gap-3">
               <div className="flex h-12 w-12 items-center justify-center rounded-full bg-sky-500/15 text-lg font-black text-sky-300">
-                MJ
+                JN
               </div>
               <div>
                 <p className="text-lg font-black uppercase tracking-wide text-white">MajiTech Plumbing Solution</p>
@@ -52,7 +52,7 @@ function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="mt-0.5 h-4 w-4 text-sky-400" />
-                <span>majiTechplumbing@gmail.com</span>
+                <span>Majitechplumbing@gmail.com</span>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 text-sky-400" />
