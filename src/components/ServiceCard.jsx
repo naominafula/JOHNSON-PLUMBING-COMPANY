@@ -3,12 +3,12 @@ import { Link } from 'react-router-dom'
 
 function ServiceCard({ title, description, image, icon: Icon }) {
   return (
-    <article className="group overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-[0_20px_50px_rgba(15,23,42,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_25px_60px_rgba(14,116,144,0.12)]">
-      <div className="overflow-hidden">
+    <article className="group rounded-[2rem] border border-slate-200 bg-white shadow-[0_20px_50px_rgba(15,23,42,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_25px_60px_rgba(14,116,144,0.12)]">
+      <div>
         <img
           src={image}
           alt={title}
-          className="service-card-image h-44 w-full max-w-full object-cover object-center transition duration-500 group-hover:scale-105 sm:h-52"
+          className="responsive-photo rounded-t-[2rem]"
         />
       </div>
       <div className="p-6">

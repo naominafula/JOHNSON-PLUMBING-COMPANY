@@ -13,7 +13,7 @@ function Hero() {
 	return (
 		<section className="relative overflow-hipublic/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpegdden bg-slate-900">
 			<div
-				className="absolute inset-0 bg-cover bg-center opacity-50"
+				className="absolute inset-0 bg-contain bg-center bg-no-repeat opacity-50"
 				style={{
 					backgroundImage: `url('${heroImage}')`,
 				}}
@@ -70,11 +70,11 @@ function Hero() {
 
 					<div className="relative">
 						<div className="rounded-[2rem] border border-white/10 bg-white/5 p-3 shadow-2xl backdrop-blur-xl sm:p-4">
-							<div className="overflow-hidden rounded-[1.5rem]">
+							<div className="w-full">
 								<img
 									src="/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpeg?auto=format&fit=crop&w=800&q=80"
 									alt="Professional plumber servicing a kitchen sink"
-									className="hero-feature-image h-[260px] w-full max-w-full object-cover object-center sm:h-[340px] lg:h-[480px]"
+									className="hero-feature-image responsive-photo"
 								/>
 							</div>
 							<div className="mt-4 grid gap-3 sm:grid-cols-3">

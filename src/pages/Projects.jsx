@@ -46,15 +46,15 @@ function Projects() {
 
       <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
         {filteredProjects.map((project) => (
-          <article key={project.title} className="group overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-[0_20px_50px_rgba(15,23,42,0.06)] transition hover:-translate-y-1 hover:shadow-[0_25px_60px_rgba(14,116,144,0.12)]">
-            <div className="relative overflow-hidden">
+          <article key={project.title} className="group rounded-[2rem] border border-slate-200 bg-white shadow-[0_20px_50px_rgba(15,23,42,0.06)] transition hover:-translate-y-1 hover:shadow-[0_25px_60px_rgba(14,116,144,0.12)]">
+            <div className="relative">
               <img
                 src={project.image}
                 alt={project.title}
                 onError={(event) => {
-                  event.currentTarget.src = 'https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=900&q=80'
+                  event.currentTarget.src = 'https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=max&w=900&q=80'
                 }}
-                className="project-card-image h-48 w-full max-w-full object-cover object-center transition duration-500 group-hover:scale-110 sm:h-56 lg:h-72"
+                className="responsive-photo rounded-t-[2rem]"
               />
               <span className="absolute left-5 top-5 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-700">
                 {project.category}

@@ -13,9 +13,9 @@ const timeline = [
 ]
 
 const team = [
-  { name: 'Michael Johnson', role: 'Founder & Lead Plumber', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80' },
-  { name: 'Alicia Reed', role: 'Project Manager', image: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80' },
-  { name: 'David Clark', role: 'Service Technician', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80' },
+  { name: 'Michael Johnson', role: 'Founder & Lead Plumber', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=max&w=700&q=80' },
+  { name: 'Alicia Reed', role: 'Project Manager', image: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=max&w=700&q=80' },
+  { name: 'David Clark', role: 'Service Technician', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=max&w=700&q=80' },
 ]
 
 function About() {
@@ -33,11 +33,11 @@ function About() {
           </p>
         </div>
 
-        <div className="about-feature-frame w-full max-w-full overflow-hidden rounded-[2rem] shadow-[0_25px_60px_rgba(15,23,42,0.10)]">
+        <div className="w-full max-w-full rounded-[2rem] shadow-[0_25px_60px_rgba(15,23,42,0.10)]">
           <img
             src="/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpeg?auto=format&fit=crop&w=1200&q=80"
             alt="Plumber working on a sink installation"
-            className="about-feature-image h-full w-full max-w-full object-cover object-center"
+            className="responsive-photo rounded-[2rem]"
           />
         </div>
       </section>
@@ -124,8 +124,8 @@ function About() {
 
         <div className="grid gap-6 md:grid-cols-3">
           {team.map((person) => (
-            <div key={person.name} className="overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-soft transition duration-300 hover:-translate-y-1">
-              <img src={person.image} alt={person.name} className="team-photo h-56 w-full max-w-full object-cover object-center sm:h-64 lg:h-80" />
+            <div key={person.name} className="rounded-[2rem] border border-slate-200 bg-white shadow-soft transition duration-300 hover:-translate-y-1">
+              <img src={person.image} alt={person.name} className="responsive-photo rounded-t-[2rem]" />
               <div className="p-6">
                 <h3 className="text-xl font-bold text-slate-900">{person.name}</h3>
                 <p className="mt-2 text-sm font-medium text-sky-700">{person.role}</p>

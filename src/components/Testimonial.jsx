@@ -49,7 +49,7 @@ function Testimonial({ items }) {
               <p className="text-base leading-7 text-slate-700 sm:text-lg sm:leading-8">“{item.quote}”</p>
 
               <div className="mt-8 flex items-center gap-4 border-t border-slate-200 pt-5">
-                <img src={item.avatar} alt={item.name} className="h-14 w-14 rounded-full object-cover" />
+                <img src={item.avatar} alt={item.name} className="avatar-photo rounded-full" />
                 <div>
                   <p className="font-bold text-slate-900">{item.name}</p>
                   <p className="text-sm text-slate-500">{item.role}</p>

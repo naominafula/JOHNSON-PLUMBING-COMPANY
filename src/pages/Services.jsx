@@ -46,7 +46,7 @@ const serviceData = [
 		description:
 			'Complete bathroom plumbing for sinks, toilets, showers, tubs, and fixture upgrades.',
 		image:
-			'https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80',
+			'https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=max&w=900&q=80',
 		icon: Bath,
 	},
 	{
@@ -115,13 +115,13 @@ function Services() {
 				{serviceData.map(({ title, description, image, icon: Icon }) => (
 					<article
 						key={title}
-						className="group overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-[0_20px_50px_rgba(15,23,42,0.06)] transition hover:-translate-y-1 hover:shadow-[0_25px_60px_rgba(14,116,144,0.12)]"
+						className="group rounded-[2rem] border border-slate-200 bg-white shadow-[0_20px_50px_rgba(15,23,42,0.06)] transition hover:-translate-y-1 hover:shadow-[0_25px_60px_rgba(14,116,144,0.12)]"
 					>
-						<div className="overflow-hidden">
+						<div>
 							<img
 								src={image}
 								alt={title}
-								className="service-card-image h-44 w-full max-w-full object-cover object-center transition duration-500 group-hover:scale-105 sm:h-52 lg:h-60"
+								className="responsive-photo rounded-t-[2rem]"
 							/>
 						</div>
 						<div className="p-5 sm:p-6">

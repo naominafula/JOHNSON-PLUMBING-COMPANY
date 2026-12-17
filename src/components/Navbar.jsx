@@ -21,7 +21,7 @@ function Navbar() {
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-700 text-lg font-black text-white shadow-lg shadow-sky-200">
               <div className="logo-circle h-11 w-11 overflow-hidden rounded-full">
                 <img
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-contain"
                   src="/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpeg"
                   alt="Majitech Logo"
                 />
