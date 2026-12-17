@@ -19,9 +19,13 @@ function Navbar() {
         <div className="flex h-20 items-center justify-between gap-3">
           <Link to="/" className="flex min-w-0 items-center gap-3" aria-label="Majitech Plumbing Company home">
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-700 text-lg font-black text-white shadow-lg shadow-sky-200">
-              <div class="logo-circle">
-    <img src="/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpeg" alt="Majitech Logo"></img>
-         </div>
+              <div className="logo-circle h-11 w-11 overflow-hidden rounded-full">
+                <img
+                  className="h-full w-full object-cover"
+                  src="/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpeg"
+                  alt="Majitech Logo"
+                />
+              </div>
             </div>
             <div className="min-w-0">
               <p className="text-base font-black uppercase tracking-wide text-slate-900 sm:text-lg">Majitech Plumbing Solution</p>

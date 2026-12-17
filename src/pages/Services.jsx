@@ -121,7 +121,7 @@ function Services() {
 							<img
 								src={image}
 								alt={title}
-								className="h-56 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-60"
+								className="service-card-image h-44 w-full max-w-full object-cover object-center transition duration-500 group-hover:scale-105 sm:h-52 lg:h-60"
 							/>
 						</div>
 						<div className="p-5 sm:p-6">

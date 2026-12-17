@@ -165,3 +165,58 @@ code {
     object-fit: cover;
     object-position: center;
 }
+
+/* Keep image blocks proportional and compact as the available viewport narrows. */
+@media (max-width: 639px) {
+  .hero-feature-image {
+    height: min(68vw, 260px);
+    object-position: center;
+  }
+
+  .service-card-image {
+    height: min(48vw, 176px);
+    object-position: center;
+  }
+
+  .project-card-image {
+    height: min(56vw, 200px);
+    object-position: center;
+  }
+
+  .about-feature-frame {
+    max-width: 100%;
+  }
+
+  .about-feature-image {
+    height: min(68vw, 260px);
+    object-position: center;
+  }
+
+  .team-photo {
+    height: min(62vw, 224px);
+    object-position: center;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .hero-feature-image {
+    height: 340px;
+  }
+
+  .service-card-image {
+    height: 208px;
+  }
+
+  .project-card-image {
+    height: 240px;
+  }
+
+  .about-feature-image {
+    height: 340px;
+  }
+
+  .team-photo {
+    height: 272px;
+  }
+}
+

@@ -54,7 +54,7 @@ function Projects() {
                 onError={(event) => {
                   event.currentTarget.src = 'https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=900&q=80'
                 }}
-                className="h-72 w-full object-cover transition duration-500 group-hover:scale-110"
+                className="project-card-image h-48 w-full max-w-full object-cover object-center transition duration-500 group-hover:scale-110 sm:h-56 lg:h-72"
               />
               <span className="absolute left-5 top-5 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-700">
                 {project.category}

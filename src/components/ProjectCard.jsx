@@ -5,7 +5,7 @@ function ProjectCard({ title, category, image, description }) {
         <img
           src={image}
           alt={title}
-          className="h-72 w-full object-cover transition duration-500 group-hover:scale-110"
+          className="project-card-image h-48 w-full max-w-full object-cover object-center transition duration-500 group-hover:scale-110 sm:h-56 lg:h-72"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/10 to-transparent opacity-80" />
         <span className="absolute left-5 top-5 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-700">

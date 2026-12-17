@@ -8,7 +8,7 @@ function ServiceCard({ title, description, image, icon: Icon }) {
         <img
           src={image}
           alt={title}
-          className="h-52 w-full object-cover transition duration-500 group-hover:scale-105"
+          className="service-card-image h-44 w-full max-w-full object-cover object-center transition duration-500 group-hover:scale-105 sm:h-52"
         />
       </div>
       <div className="p-6">

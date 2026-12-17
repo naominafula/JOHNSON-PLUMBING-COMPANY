@@ -74,7 +74,7 @@ function Hero() {
 								<img
 									src="/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpeg?auto=format&fit=crop&w=800&q=80"
 									alt="Professional plumber servicing a kitchen sink"
-									className="h-[780px] w-full object-cover sm:h-[840px] lg:h-[480px]"
+									className="hero-feature-image h-[260px] w-full max-w-full object-cover object-center sm:h-[340px] lg:h-[480px]"
 								/>
 							</div>
 							<div className="mt-4 grid gap-3 sm:grid-cols-3">
