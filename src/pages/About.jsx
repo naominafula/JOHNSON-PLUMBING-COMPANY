@@ -13,9 +13,9 @@ const timeline = [
 ]
 
 const team = [
-  { name: 'Michael Johnson', role: 'Founder & Lead Plumber', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=max&w=700&q=80' },
-  { name: 'Alicia Reed', role: 'Project Manager', image: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=max&w=700&q=80' },
-  { name: 'David Clark', role: 'Service Technician', image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=max&w=700&q=80' },
+  { name: 'Johnson Isaac', role: 'Founder & Lead Plumber', image: '/images/WhatsApp Image 2026-12-18 at 12.45.20 PM.jpeg?auto=format&fit=max&w=700&q=80' },
+  { name: 'Felix Mwangi', role: 'Project Manager', image: '/images/WhatsApp Image 2026-12-18 at 12.48.23 PM.jpeg?auto=format&fit=max&w=700&q=80' },
+  { name: 'David Clark', role: 'Service Technician', image: '/images/WhatsApp Image 2026-12-18 at 12.48.23 PM.jpeg?auto=format&fit=max&w=700&q=80' },
 ]
 
 function About() {
@@ -44,7 +44,7 @@ function About() {
 
       <section className="mt-20 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
         <div className="rounded-[2rem] bg-slate-100 p-6">
-          <p className="text-3xl font-black text-slate-900">18+</p>
+          <p className="text-3xl font-black text-slate-900">2+</p>
           <p className="mt-2 text-sm text-slate-600">Years of plumbing experience</p>
         </div>
         <div className="rounded-[2rem] bg-slate-100 p-6">

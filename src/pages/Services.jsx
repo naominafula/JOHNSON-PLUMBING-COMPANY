@@ -14,7 +14,7 @@ const serviceData = [
 		description:
 			'Scalable plumbing systems and maintenance services built for busy commercial environments.',
 		image:
-			'/images/Emergency Faucet Repair in Newnan, GA.jpeg?auto=format&fit=crop&w=900&q=80',
+			'/images/WhatsApp Image 2026-12-18 at 12.31.52 PM.jpeg?auto=format&fit=crop&w=900&q=80',
 		icon: Building2,
 	},
 	{
