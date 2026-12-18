@@ -15,7 +15,7 @@ const timeline = [
 const team = [
   { name: 'Johnson Isaac', role: 'Founder & Lead Plumber', image: '/images/WhatsApp Image 2026-12-18 at 12.45.20 PM.jpeg?auto=format&fit=max&w=700&q=80' },
   { name: 'Felix Mwangi', role: 'Project Manager', image: '/images/WhatsApp Image 2026-12-18 at 12.48.23 PM.jpeg?auto=format&fit=max&w=700&q=80' },
-  { name: 'David Clark', role: 'Service Technician', image: '/images/WhatsApp Image 2026-12-18 at 12.48.23 PM.jpeg?auto=format&fit=max&w=700&q=80' },
+  { name: 'Trevon Karanja', role: 'Service Technician', image: '/images/WhatsApp Image 2026-12-18 at 12.54.31 PM.jpeg?auto=format&fit=max&w=700&q=80' },
 ]
 
 function About() {

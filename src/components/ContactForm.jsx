@@ -7,6 +7,7 @@ const initialState = {
   service: 'Residential Plumbing',
   message: '',
 }
+const contactEmail = 'majitechplumbing@gmail.com'
 
 const validators = {
   fullName: (value) => value.trim().length >= 2,
@@ -52,7 +53,19 @@ function ContactForm() {
 
     setErrors({})
     setSubmitted(true)
-    setForm(initialState)
+
+    const subject = `Plumbing request from ${form.fullName}`
+    const body = [
+      `Name: ${form.fullName}`,
+      `Email: ${form.email}`,
+      `Phone: ${form.phone}`,
+      `Service: ${form.service}`,
+      '',
+      'Message:',
+      form.message,
+    ].join('\n')
+
+    window.location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
   }
 
   return (
@@ -152,7 +165,7 @@ function ContactForm() {
 
         {submitted && (
           <p className="rounded-full bg-emerald-50 px-4 py-2 text-sm font-medium text-emerald-700">
-            Your request has been submitted successfully.
+            Your email app should open with your request ready to send.
           </p>
         )}
       </div>
