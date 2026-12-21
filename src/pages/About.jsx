@@ -7,7 +7,7 @@ const values = [
 ]
 
 const timeline = [
-  { title: 'Founded', text: 'MajiTech Plumbing Company began with a mission to deliver dependable home services in the community.' },
+  { title: 'Founded', text: 'JoNaTech Plumbing Company began with a mission to deliver dependable home services in the community.' },
   { title: 'Expanded Services', text: 'We grew from residential repairs into full commercial and emergency plumbing support.' },
   { title: 'Trusted Brand', text: 'Our reputation strengthened through consistent workmanship and customer-first service.' },
 ]
@@ -26,7 +26,7 @@ function About() {
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-sky-700">About Us</p>
           <h1 className="mt-3 text-4xl font-black text-slate-900 md:text-5xl">Delivering plumbing solutions with care and precision.</h1>
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            MajiTech Plumbing Solution has been helping homeowners and businesses solve everyday plumbing challenges with dependable service and lasting solutions.
+            JoNaTech Plumbing Solution has been helping homeowners and businesses solve everyday plumbing challenges with dependable service and lasting solutions.
           </p>
           <p className="mt-5 text-base leading-8 text-slate-600">
             From emergency repairs to custom installations, our team combines technical expertise with a strong commitment to customer care. We focus on quality, safety, and transparency in every project.
@@ -35,7 +35,7 @@ function About() {
 
         <div className="w-full max-w-full rounded-[2rem] shadow-[0_25px_60px_rgba(15,23,42,0.10)]">
           <img
-            src="/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpeg?auto=format&fit=crop&w=1200&q=80"
+            src="/images/WhatsApp Image 2026-12-18 at 2.16.33 PM.jpeg?auto=format&fit=crop&w=1200&q=80"
             alt="Plumber working on a sink installation"
             className="responsive-photo rounded-[2rem]"
           />

@@ -22,14 +22,14 @@ function Navbar() {
               <div className="logo-circle h-11 w-11 overflow-hidden rounded-full">
                 <img
                   className="h-full w-full object-contain"
-                  src="/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpeg"
-                  alt="Majitech Logo"
+                  src="/images/WhatsApp Image 2026-12-18 at 2.16.33 PM.jpeg"
+                  alt="JoNaTech Logo"
                 />
               </div>
             </div>
             <div className="min-w-0">
-              <p className="text-base font-black uppercase tracking-wide text-slate-900 sm:text-lg">Majitech Plumbing Solution</p>
-              <p className="text-[9px] font-semibold uppercase tracking-[0.28em] text-slate-500 sm:text-[10px]">majitech.plumbing</p>
+              <p className="text-base font-black uppercase tracking-wide text-slate-900 sm:text-lg">JoNaTech Plumbing Solution</p>
+              <p className="text-[9px] font-semibold uppercase tracking-[0.28em] text-slate-500 sm:text-[10px]">jonatech.plumbing</p>
             </div>
           </Link>
 

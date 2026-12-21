@@ -20,8 +20,8 @@ function Footer() {
                 JN
               </div>
               <div>
-                <p className="text-lg font-black uppercase tracking-wide text-white">MajiTech Plumbing Solution</p>
-                <p className="text-[10px] font-semibold uppercase tracking-[0.32em] text-slate-400">majitech.plumbing</p>
+                <p className="text-lg font-black uppercase tracking-wide text-white">JoNaTech Plumbing Solution</p>
+                <p className="text-[10px] font-semibold uppercase tracking-[0.32em] text-slate-400">jonatech.plumbing</p>
               </div>
             </div>
             <p className="text-sm leading-7 text-slate-300">
@@ -52,7 +52,7 @@ function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="mt-0.5 h-4 w-4 text-sky-400" />
-                <span>Majitechplumbing@gmail.com</span>
+                <span>jonatechplumbingsolution@gmail.com</span>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 text-sky-400" />
@@ -81,7 +81,7 @@ function Footer() {
         </div>
 
         <div className="mt-10 border-t border-slate-800 pt-6 text-center text-sm text-slate-400">
-          © 2026 MajiTech Plumbing Solution. All rights reserved.
+          © 2026 JoNaTech Plumbing Solution. All rights reserved.
         </div>
       </div>
     </footer>

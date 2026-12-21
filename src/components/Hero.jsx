@@ -7,11 +7,11 @@ const highlights = [
 	{ label: 'Customer Satisfaction', value: '98%' },
 ]
 
-const heroImage = `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-11-10 at 11.13.16 AM.jpeg?auto=format&fit=crop&w=1600&q=80`
+const heroImage = `${import.meta.env.BASE_URL}/images/WhatsApp Image 2026-12-18 at 2.16.33 PM.jpeg?auto=format&fit=crop&w=1600&q=80`
 
 function Hero() {
 	return (
-		<section className="relative overflow-hipublic/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpegdden bg-slate-900">
+		<section className="relative overflow-hidden bg-slate-900">
 			<div
 				className="absolute inset-0 bg-contain bg-center bg-no-repeat opacity-50"
 				style={{
@@ -72,7 +72,7 @@ function Hero() {
 						<div className="rounded-[2rem] border border-white/10 bg-white/5 p-3 shadow-2xl backdrop-blur-xl sm:p-4">
 							<div className="w-full">
 								<img
-									src="/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpeg?auto=format&fit=crop&w=800&q=80"
+									src="/images/WhatsApp Image 2026-12-18 at 2.16.33 PM.jpeg?auto=format&fit=crop&w=800&q=80"
 									alt="Professional plumber servicing a kitchen sink"
 									className="hero-feature-image responsive-photo"
 								/>

@@ -70,7 +70,7 @@ const testimonials = [
     name: 'Naomi Nafula',
     role: 'Homeowner',
     avatar: `${import.meta.env.BASE_URL}images/WhatsApp Image 2026-11-10 at 11.22.33 AM.jpeg?auto=format&fit=crop&w=300&q=80`,
-    quote: 'MajiTech Plumbing arrived the same day and fixed a major leak in our kitchen. The team was professional, respectful, and very tidy.',
+    quote: 'JoNaTech Plumbing arrived the same day and fixed a major leak in our kitchen. The team was professional, respectful, and very tidy.',
   },
   {
     name: 'Ham Phillips',
@@ -87,19 +87,14 @@ const testimonials = [
   {
     name: 'Tisha Muthoni',
     role: 'Homeowner',
-    avatar: `${import.meta.env.BASE_URL}images/687150855681385903.jpeg?auto=format&fit=crop&w=300&q=80`,
+    avatar: `${import.meta.env.BASE_URL}public/images/WhatsApp Image 2026-12-21 at 4.05.26 PM.jpeg?auto=format&fit=crop&w=300&q=80`,
     quote: 'I had a plumbing emergency late at night, and they responded quickly and fixed the issue. I felt safe and well taken care of.',
   },
-  {
-    name: 'David Clark',
-    role: 'Homeowner',
-    avatar: `${import.meta.env.BASE_URL}images/951244752535308854.jpeg?auto=format&fit=crop&w=300&q=80`,
-    quote: 'The team was courteous, efficient, and left the work area spotless. I highly recommend their services.',
-  },
+  
   {
     name: 'Alicia Reed',
     role: 'Client',
-    avatar: `${import.meta.env.BASE_URL}images/611645193176191588.jpeg?auto=format&fit=crop&w=300&q=80`,
+    avatar: `${import.meta.env.BASE_URL}/images/WhatsApp Image 2026-12-21 at 4.04.20 PM.jpeg?auto=format&fit=crop&w=300&q=80`,
     quote: 'They installed a new water heater for our office, and the process was seamless. The technician explained everything clearly.',
   },
 ]

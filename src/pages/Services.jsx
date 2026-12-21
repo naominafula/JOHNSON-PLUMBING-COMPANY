@@ -6,7 +6,7 @@ const serviceData = [
 		description:
 			'Reliable fixtures, fittings, and plumbing repairs for comfortable, efficient homes.',
 		image:
-			'/images/WhatsApp Image 2026-11-18 at 12.31.00 PM.jpeg?auto=format&fit=crop&w=900&q=80',
+			'/images/WhatsApp Image 2026-12-18 at 2.16.33 PM.jpeg?auto=format&fit=crop&w=900&q=80',
 		icon: House,
 	},
 	{
@@ -54,7 +54,7 @@ const serviceData = [
 		description:
 			'Installation and maintenance for kitchen sinks, disposals, supply lines, and plumbing layouts.',
 		image:
-			`public/images/WhatsApp Image 2026-11-18 at 12.30.33 PM (1).jpeg?auto=format&fit=crop&w=900&q=80`,
+			`/images/Expert Plumbing Services by Handyman Unique – Fast & Reliable!.jpeg?auto=format&fit=crop&w=900&q=80`,
 		icon: Sparkles,
 	},
 	{
