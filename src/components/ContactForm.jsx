@@ -7,7 +7,7 @@ const initialState = {
   service: 'Residential Plumbing',
   message: '',
 }
-const contactEmail = 'majitechplumbing@gmail.com'
+const contactEmail = 'jonatechplumbingsolution@gmail.com'
 
 const validators = {
   fullName: (value) => value.trim().length >= 2,
