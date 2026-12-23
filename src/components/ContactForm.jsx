@@ -19,11 +19,13 @@ const validators = {
 function ContactForm() {
   const [form, setForm] = useState(initialState)
   const [errors, setErrors] = useState({})
+  const [sendStatus, setSendStatus] = useState('')
 
   const handleChange = (event) => {
     const { name, value } = event.target
     setForm((current) => ({ ...current, [name]: value }))
     setErrors((current) => ({ ...current, [name]: '' }))
+    setSendStatus('')
   }
 
   const validateForm = () => {
@@ -39,22 +41,47 @@ function ContactForm() {
     return nextErrors
   }
 
-  const handleSubmit = (event) => {
+  const handleSubmit = async (event) => {
+    event.preventDefault()
     const nextErrors = validateForm()
 
     if (Object.keys(nextErrors).length > 0) {
-      event.preventDefault()
       setErrors(nextErrors)
       return
     }
 
     setErrors({})
+    setSendStatus('sending')
+
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${contactEmail}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          ...form,
+          _subject: `Plumbing request from ${form.fullName}`,
+          _replyto: form.email,
+        }),
+      })
+      const result = await response.json()
+
+      if (!response.ok || (result.success !== true && result.success !== 'true')) {
+        throw new Error(result.message || 'The email service could not accept your request.')
+      }
+
+      setSendStatus('success')
+      setForm(initialState)
+    } catch (error) {
+      console.error('Contact form submission failed:', error)
+      setSendStatus('error')
+    }
   }
 
   return (
     <form
-      action={`https://formsubmit.co/${contactEmail}`}
-      method="POST"
       onSubmit={handleSubmit}
       className="space-y-5 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-[0_20px_50px_rgba(15,23,42,0.06)] lg:p-8"
       noValidate
@@ -149,14 +176,14 @@ function ContactForm() {
         {errors.message && <p className="mt-2 text-sm text-red-500">{errors.message}</p>}
       </div>
 
-      <p className="text-sm text-slate-500">
-        Submitting sends your details to our email delivery provider so we can receive your request.
-      </p>
-
       <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <button type="submit" className="btn-primary">
-          Submit Request
+        <button type="submit" className="btn-primary" disabled={sendStatus === 'sending'}>
+          {sendStatus === 'sending' ? 'Sending…' : 'Submit Request'}
         </button>
+        <p aria-live="polite" className="text-sm text-slate-600">
+          {sendStatus === 'success' && 'Request sent. We will get back to you soon.'}
+          {sendStatus === 'error' && 'Could not send your request. Please try again or contact us by phone or WhatsApp.'}
+        </p>
       </div>
     </form>
   )
