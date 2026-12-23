@@ -1,4 +1,4 @@
-import { Clock3, Mail, MapPin, Phone, ShieldCheck } from 'lucide-react'
+import { Clock3, Mail, MapPin, MessageCircle, Phone, ShieldCheck } from 'lucide-react'
 import ContactForm from '../components/ContactForm'
 
 function Contact() {
@@ -31,6 +31,15 @@ function Contact() {
             </div>
             <h2 className="text-2xl font-bold text-slate-900">Email us</h2>
             <a href="mailto:jonatechplumbingsolution@gmail.com" className="mt-3 block text-lg font-semibold text-sky-700">jonatechplumbingsolution@gmail.com</a>
+            <a
+              href="https://wa.me/254799323594"
+              target="_blank"
+              rel="noreferrer"
+              className="mt-4 inline-flex items-center gap-2 font-semibold text-emerald-700 transition hover:text-emerald-800"
+            >
+              <MessageCircle className="h-5 w-5" />
+              Message us on WhatsApp
+            </a>
           </div>
 
           <div className="rounded-[2rem] bg-slate-100 p-6 transition duration-300 hover:-translate-y-1">

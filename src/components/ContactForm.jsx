@@ -19,13 +19,11 @@ const validators = {
 function ContactForm() {
   const [form, setForm] = useState(initialState)
   const [errors, setErrors] = useState({})
-  const [submitted, setSubmitted] = useState(false)
 
   const handleChange = (event) => {
     const { name, value } = event.target
     setForm((current) => ({ ...current, [name]: value }))
     setErrors((current) => ({ ...current, [name]: '' }))
-    setSubmitted(false)
   }
 
   const validateForm = () => {
@@ -42,34 +40,27 @@ function ContactForm() {
   }
 
   const handleSubmit = (event) => {
-    event.preventDefault()
     const nextErrors = validateForm()
 
     if (Object.keys(nextErrors).length > 0) {
+      event.preventDefault()
       setErrors(nextErrors)
-      setSubmitted(false)
       return
     }
 
     setErrors({})
-    setSubmitted(true)
-
-    const subject = `Plumbing request from ${form.fullName}`
-    const body = [
-      `Name: ${form.fullName}`,
-      `Email: ${form.email}`,
-      `Phone: ${form.phone}`,
-      `Service: ${form.service}`,
-      '',
-      'Message:',
-      form.message,
-    ].join('\n')
-
-    window.location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-[0_20px_50px_rgba(15,23,42,0.06)] lg:p-8" noValidate>
+    <form
+      action={`https://formsubmit.co/${contactEmail}`}
+      method="POST"
+      onSubmit={handleSubmit}
+      className="space-y-5 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-[0_20px_50px_rgba(15,23,42,0.06)] lg:p-8"
+      noValidate
+    >
+      <input type="hidden" name="_subject" value={`Plumbing request from ${form.fullName || 'website visitor'}`} />
+      <input type="hidden" name="_replyto" value={form.email} />
       <div className="grid gap-5 md:grid-cols-2">
         <div>
           <label htmlFor="fullName" className="mb-2 block text-sm font-medium text-slate-700">
@@ -158,16 +149,14 @@ function ContactForm() {
         {errors.message && <p className="mt-2 text-sm text-red-500">{errors.message}</p>}
       </div>
 
+      <p className="text-sm text-slate-500">
+        Submitting sends your details to our email delivery provider so we can receive your request.
+      </p>
+
       <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
         <button type="submit" className="btn-primary">
           Submit Request
         </button>
-
-        {submitted && (
-          <p className="rounded-full bg-emerald-50 px-4 py-2 text-sm font-medium text-emerald-700">
-            Your email app should open with your request ready to send.
-          </p>
-        )}
       </div>
     </form>
   )
